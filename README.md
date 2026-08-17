@@ -1,6 +1,6 @@
-# SentinelZT — Design and Implementation of a Zero Trust Security Module
+# SentinelZT - Design and Implementation of a Zero Trust Security Module
 
-SentinelZT is a defensive, educational Zero Trust access-control module. It evaluates every resource request using identity, role, device posture, live network context, resource sensitivity and MFA assurance—then explicitly allows, denies or demands step-up verification.
+SentinelZT is a defensive, educational Zero Trust access-control module. It evaluates every resource request using identity, role, device posture, live network context, resource sensitivity and MFA assurance-then explicitly allows, denies or demands step-up verification.
 
 The implementation follows the logical Policy Engine, Policy Administrator and Policy Enforcement Point model described by NIST SP 800-207. It does not equate an internal network with trust.
 
@@ -97,5 +97,5 @@ Production work requires organizational identity federation, WebAuthn, certifica
 
 ## Standards references
 
-- [NIST SP 800-207 — Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)
+- [NIST SP 800-207 - Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)
 - [CISA Zero Trust Maturity Model 2.0](https://www.cisa.gov/resources-tools/resources/zero-trust-maturity-model)
